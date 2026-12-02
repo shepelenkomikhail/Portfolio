@@ -81,10 +81,10 @@ export async function POST(request: Request) {
       to,
       replyTo: { name, address: email },
       subject: `Portfolio: message from ${name}`,
-      text: `From: ${name} <${email}>\n\n${message}\n\n— sent from shepelenkomykhailo.com`,
+      text: `From: ${name} <${email}>\n\n${message}\n\n— sent from shepelenkomykhailo.vercel.app`,
       html: `<p><strong>From:</strong> ${escapeHtml(name)} &lt;${escapeHtml(email)}&gt;</p>
 <p style="white-space:pre-wrap">${escapeHtml(message)}</p>
-<p style="color:#888;font-size:12px">Sent from the contact form on shepelenkomykhailo.com — just press Reply to answer.</p>`,
+<p style="color:#888;font-size:12px">Sent from the contact form on shepelenkomykhailo.vercel.app — just press Reply to answer.</p>`,
     })
     return json(200, { ok: true })
   } catch (error) {
